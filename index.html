@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Convite Especial ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button class="btn open-btn" onclick="abrirConvite()">💌 Abrir Convite</button>
+
+  <div class="container" id="convite">
+    <h1>Convite Especial ❤️</h1>
+    <p>Minha querida Rebeca,</p>
+    <p>Quero te convidar para um almoço especial comigo no próximo <strong>sábado, 16 de agosto</strong>! 🌹</p>
+    <p>Será um momento só nosso, com muito carinho e sabor. 💕</p>
+
+    <h2>Cardápio do Almoço</h2>
+    <ul>
+      <li>🍝 Macarrão com queijo e brócolis gratinado</li>
+      <li>🍫 Sobremesa: Brownie com sorvete de baunilha caseiro</li>
+      <li>🥤 Bebida: Coca-Cola bem geladinha</li>
+    </ul>
+
+    <p class="heart">❤️ Te espero ansiosamente! ❤️</p>
+    <p><strong>Você aceita?</strong></p>
+    <button class="btn accept-btn" onclick="aceitarConvite()">Sim</button>
+    <button class="btn deny-btn" onclick="negarConvite(this)">Não</button>
+
+    <audio id="bg-music" loop>
+      <source src="assets/music.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <div id="cartaFinal">
+    <h1>Te espero!</h1>
+    <p>Eu te amo ❤️</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

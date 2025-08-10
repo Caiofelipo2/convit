@@ -1,0 +1,108 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  color: #333;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+  position: relative;
+}
+.container,
+#cartaFinal {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+.container {
+  display: none;
+}
+#cartaFinal {
+  display: none;
+  font-size: 1.5em;
+  color: #d63384;
+  position: relative;
+  min-height: 200px;
+}
+h1 {
+  color: #d63384;
+  font-size: 2.5em;
+}
+h2 {
+  color: #ff4d6d;
+  margin-top: 30px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  font-size: 1.2em;
+  margin: 15px 0;
+}
+.heart {
+  font-size: 2em;
+  color: red;
+  margin-top: 20px;
+}
+.btn {
+  margin-top: 20px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.1em;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  position: relative;
+}
+.btn:hover {
+  background: #e60050;
+}
+.deny-btn {
+  position: relative;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Fogos de artifício */
+.firework {
+  position: fixed;
+  pointer-events: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ff3366;
+  box-shadow: 0 0 10px 3px #ff3366, 0 0 20px 6px #ff6699;
+  animation: fireworkAnim 800ms linear forwards;
+}
+@keyframes fireworkAnim {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-150px) scale(0.5);
+  }
+}
+#cartaFinal h1 {
+  margin-bottom: 40px;
+  font-size: 3em;
+}
+#cartaFinal p {
+  font-size: 2em;
+  margin: 0;
+}
